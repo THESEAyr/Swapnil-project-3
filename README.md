@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# न्यू त्रिमूर्ती स्टील फर्निचर (New Trimurti Steel Furniture)
 
-# Run and deploy your AI Studio app
+This is a modern, professional, and mobile-friendly Marathi website for a furniture business.
 
-This contains everything you need to run your app locally.
+## Features
+- Premium Dark + Gold theme
+- Fully responsive design
+- WhatsApp integration
+- Google Maps location
+- Product showcase
 
-View your app in AI Studio: https://ai.studio/apps/a1de5b31-358f-4ffb-b0be-9124baecb1a3
+## Deployment on Netlify
 
-## Run Locally
+To deploy this website on Netlify, follow these steps:
 
-**Prerequisites:**  Node.js
+1.  **Connect to GitHub/GitLab/Bitbucket**: Push this code to a repository.
+2.  **Create a New Site on Netlify**: Select your repository.
+3.  **Build Settings**:
+    - **Build Command**: `npm run build`
+    - **Publish Directory**: `dist`
+4.  **Environment Variables**:
+    - Go to **Site Settings > Build & Deploy > Environment > Environment variables**.
+    - Add `GEMINI_API_KEY` if you plan to use AI features (though this landing page is currently static).
+5.  **Deploy**: Click "Deploy site".
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The `netlify.toml` file included in this project handles the build configuration and redirects automatically.
